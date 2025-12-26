@@ -1,1 +1,1 @@
-# odin-recipes
+Using this project to create a html file containing recipes, so i can show the git skills, like commiting, creating html boilerplate, linking to absolute and relative links, using images and its different formats, creating effective text in html
